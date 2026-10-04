@@ -15,7 +15,7 @@
 - **Canonical Project Manifest:** `PROJECT_MANIFEST.json`
 - **Report Artifacts and Metric Snapshots:** `report_artifacts/README.md`
 - **Current Results Summary:** `docs/RESULTS_SUMMARY_CURRENT.md`
-- **World-Best Runtime and DALG v1.1 Notes:** `docs/WORLD_BEST_AND_DALG_V1_1.md`
+- **Runtime and DALG v1.1 Notes:** `docs/WORLD_BEST_AND_DALG_V1_1.md`
 - **Figure Index:** `docs/FIGURES.md`
 - **Public Project Site:** [https://alikestocode.github.io/LayerForge-X-final/](https://alikestocode.github.io/LayerForge-X-final/)
 - **Local Browser Interface:** `layerforge webui --open-browser`
@@ -43,13 +43,13 @@ The following figures provide a comparative analysis of the LayerForge-X pipelin
   <img src="docs/figures/transparent_benchmark.png" alt="Transparent decomposition benchmark figure" width="100%" />
 </p>
 
-### Frontier Performance Metrics (Five-Image Review)
+### Recomposition Fidelity (Five-Image Review)
 
-The following table summarizes the performance of LayerForge-X variants against external baselines:
+The table compares LayerForge-X variants with Qwen-Image-Layered baselines on a five-image review set. PSNR and SSIM measure how closely the recomposed layers reproduce the input image. They reward reconstruction fidelity rather than decomposition quality, and they favour pipelines that keep input pixels over a generative model such as Qwen-Image-Layered. Self-Eval is this project's own score, which adds editability penalties against copy-like decompositions (see [Frontier comparison and self-evaluation](#frontier-comparison-and-self-evaluation)). Ground-truth results on synthetic scenes are reported under [Promptable target extraction](#promptable-target-extraction) and [Transparent / alpha-composited decomposition](#transparent--alpha-composited-decomposition).
 
 | Method | Mean PSNR | Mean SSIM | Mean Self-Eval | Observations |
 |---|---:|---:|---:|---|
-| **LayerForge Native** | 37.6688 | 0.9708 | 0.6283 | Highest structural fidelity and selector score |
+| **LayerForge Native** | 37.6688 | 0.9708 | 0.6283 | Highest recomposition fidelity and self-eval score on this set |
 | LayerForge Peeling | 27.0988 | 0.9096 | 0.4783 | Recursive residual decomposition approach |
 | Qwen Raw (4) | 29.0757 | 0.8850 | 0.2541 | Direct Qwen-Image-Layered baseline |
 | Qwen + Graph Preserve (4) | 28.5539 | 0.8638 | 0.5259 | Optimized visual order with DALG metadata |
