@@ -17,7 +17,7 @@
 - **Current Results Summary:** `docs/RESULTS_SUMMARY_CURRENT.md`
 - **Runtime and DALG v1.1 Notes:** `docs/WORLD_BEST_AND_DALG_V1_1.md`
 - **Figure Index:** `docs/FIGURES.md`
-- **Public Project Site:** [https://alikestocode.github.io/LayerForge-X-final/](https://alikestocode.github.io/LayerForge-X-final/)
+- **Public Project Site:** [https://alikestocode.github.io/LayerForge-X/](https://alikestocode.github.io/LayerForge-X/)
 - **Local Browser Interface:** `layerforge webui --open-browser`
 - **GitHub Pages Source:** `docs/index.html`
 
@@ -128,9 +128,9 @@ schemas/
 ## Install
 
 ```bash
-# If you extracted a GitHub archive, the folder is usually LayerForge-X-final-main.
+# If you extracted a GitHub archive, the folder is usually LayerForge-X-main.
 # If you cloned the repo directly, just cd into the repo root.
-cd LayerForge-X-final-main
+cd LayerForge-X-main
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -189,7 +189,7 @@ layerforge run \
 The repository includes a static project site rooted at `docs/`. Once GitHub Pages is enabled for the repository, the published entry point is:
 
 ```text
-https://alikestocode.github.io/LayerForge-X-final/
+https://alikestocode.github.io/LayerForge-X/
 ```
 
 The site is data-driven from the committed manifest and metric snapshots and links directly to the final report, figures, and JSON summaries.

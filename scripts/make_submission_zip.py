@@ -60,7 +60,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Create a submission ZIP without heavyweight local artifacts or internal notes.")
     parser.add_argument(
         "--output",
-        default="/tmp/LayerForge-X-final-submission.zip",
+        default="/tmp/LayerForge-X-submission.zip",
         help="Output ZIP path.",
     )
     return parser.parse_args()

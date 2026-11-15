@@ -291,7 +291,7 @@
       "winner": "manual_precision"
     }
   },
-  "project": "LayerForge-X-final",
+  "project": "LayerForge-X",
   "public_benchmarks": {
     "ade20k_dataset_dir": "data/ade20k/ADEChallengeData2016",
     "ade20k_summary": "report_artifacts/metrics_snapshots/ade20k_group_benchmark_summary.json",

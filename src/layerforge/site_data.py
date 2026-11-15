@@ -255,7 +255,7 @@ def build_project_site_payload(repo_root: Path) -> dict[str, Any]:
     effects = _read_json(repo_root / "report_artifacts/metrics_snapshots/effects_demo_metrics.json")
 
     repo_identity = _discover_repo_identity(repo_root)
-    owner, repo = repo_identity if repo_identity is not None else ("ALikesToCode", "LayerForge-X-final")
+    owner, repo = repo_identity if repo_identity is not None else ("ALikesToCode", "LayerForge-X")
     repo_url = f"https://github.com/{owner}/{repo}"
     pages_url = f"https://{owner.lower()}.github.io/{repo}/"
 

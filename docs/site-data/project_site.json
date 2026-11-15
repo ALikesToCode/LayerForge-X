@@ -123,11 +123,11 @@
       "label": "API contract"
     },
     {
-      "href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/PROJECT_MANIFEST.json",
+      "href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/PROJECT_MANIFEST.json",
       "label": "Canonical manifest on GitHub"
     },
     {
-      "href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/report_artifacts/README.md",
+      "href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/report_artifacts/README.md",
       "label": "Repository artifacts on GitHub"
     }
   ],
@@ -548,10 +548,10 @@
     {
       "docs_path": null,
       "group": "Repository references",
-      "href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/README.md",
+      "href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/README.md",
       "label": "LayerForge-X",
       "published": false,
-      "raw_href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/README.md",
+      "raw_href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/README.md",
       "source_asset": null,
       "source_path": "README.md",
       "surface_label": "Repository markdown on GitHub"
@@ -559,10 +559,10 @@
     {
       "docs_path": null,
       "group": "Repository references",
-      "href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/examples/README.md",
+      "href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/examples/README.md",
       "label": "Examples",
       "published": false,
-      "raw_href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/examples/README.md",
+      "raw_href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/examples/README.md",
       "source_asset": null,
       "source_path": "examples/README.md",
       "surface_label": "Repository markdown on GitHub"
@@ -570,10 +570,10 @@
     {
       "docs_path": null,
       "group": "Repository references",
-      "href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/models/README.md",
+      "href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/models/README.md",
       "label": "Models",
       "published": false,
-      "raw_href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/models/README.md",
+      "raw_href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/models/README.md",
       "source_asset": null,
       "source_path": "models/README.md",
       "surface_label": "Repository markdown on GitHub"
@@ -581,10 +581,10 @@
     {
       "docs_path": null,
       "group": "Repository references",
-      "href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/report_artifacts/README.md",
+      "href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/report_artifacts/README.md",
       "label": "Report Artifacts",
       "published": false,
-      "raw_href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/report_artifacts/README.md",
+      "raw_href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/report_artifacts/README.md",
       "source_asset": null,
       "source_path": "report_artifacts/README.md",
       "surface_label": "Repository markdown on GitHub"
@@ -592,10 +592,10 @@
     {
       "docs_path": null,
       "group": "Repository references",
-      "href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/report_artifacts/command_log.md",
+      "href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/report_artifacts/command_log.md",
       "label": "Command Log",
       "published": false,
-      "raw_href": "https://github.com/ALikesToCode/LayerForge-X-final/blob/main/report_artifacts/command_log.md",
+      "raw_href": "https://github.com/ALikesToCode/LayerForge-X/blob/main/report_artifacts/command_log.md",
       "source_asset": null,
       "source_path": "report_artifacts/command_log.md",
       "surface_label": "Repository markdown on GitHub"
@@ -608,9 +608,9 @@
   },
   "project": {
     "abstract": "LayerForge-X represents a single RGB image as a depth-aware amodal layer graph (DALG) whose nodes are editable RGBA layers and whose edges encode pairwise occlusion evidence. The repository couples a native graph pipeline with Qwen-Image-Layered enrichment, recursive peeling, prompt-conditioned extraction, transparent-layer recovery, and editability-aware evaluation.",
-    "name": "LayerForge-X-final",
-    "pages_url": "https://alikestocode.github.io/LayerForge-X-final/",
-    "repo_url": "https://github.com/ALikesToCode/LayerForge-X-final",
+    "name": "LayerForge-X",
+    "pages_url": "https://alikestocode.github.io/LayerForge-X/",
+    "repo_url": "https://github.com/ALikesToCode/LayerForge-X",
     "tagline": "Depth-aware amodal layered image decomposition from a single RGB image"
   },
   "public_benchmarks": {

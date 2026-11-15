@@ -4,8 +4,8 @@ message: "If you use this repository, please cite the repository and the final r
 type: software
 authors:
   - family-names: "ALikesToCode"
-repository-code: "https://github.com/ALikesToCode/LayerForge-X-final"
-url: "https://alikestocode.github.io/LayerForge-X-final/"
+repository-code: "https://github.com/ALikesToCode/LayerForge-X"
+url: "https://alikestocode.github.io/LayerForge-X/"
 license: "MIT"
 version: "1.0.0"
 date-released: "2026-04-23"
