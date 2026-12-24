@@ -6,7 +6,7 @@ authors:
   - family-names: "ALikesToCode"
 repository-code: "https://github.com/ALikesToCode/LayerForge-X"
 url: "https://alikestocode.github.io/LayerForge-X/"
-license: "MIT"
+license-url: "https://github.com/ALikesToCode/LayerForge-X/blob/main/LICENSE"
 version: "1.0.0"
 date-released: "2026-04-23"
 abstract: >

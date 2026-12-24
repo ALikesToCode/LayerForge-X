@@ -937,3 +937,7 @@ Measured interpretation:
 ## Public benchmark roadmap
 
 The current public-benchmark status and the planned dataset extensions are tracked in [docs/PUBLIC_BENCHMARKS.md](docs/PUBLIC_BENCHMARKS.md).
+
+## License
+
+Source-available, not open source: free for noncommercial use, no AI training, and no rights for Anthropic, OpenAI, Google or Meta. See [LICENSE](LICENSE). Versions published before this change stay under the MIT License.
